@@ -2,10 +2,8 @@ name: Sync forks with upstream
 
 on:
   schedule:
-    # Every Monday at 05:57 UTC (06:57 CET / 07:57 CEST)
-    - cron: "57 5 * * 1"
-    # Every Thursday at 17:57 UTC (18:57 CET / 19:57 CEST)
-    - cron: "57 17 * * 4"
+    # Every day at 05:57 UTC (06:57 CET / 07:57 CEST)
+    - cron: "57 5 * * *"
   workflow_dispatch:
   pull_request:
   push:
